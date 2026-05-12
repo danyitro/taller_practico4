@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #e09ee6, #f9d9ef);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    background:rgb(244, 239, 239);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    color:#621b61;
+}
+
+.upload-section{
+    margin-bottom:25px;
+    text-align:center;
+}
+
+input[type="file"]{
+    padding:10px;
+    border:1px solid #cbc5c5;
+    border-radius:10px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.upload-section button{
+    background:#4f064a;
+    color:rgb(245, 240, 240);
+}
+
+.carousel{
+    position:relative;
+    width:100%;
+    height:450px;
+    overflow:hidden;
+    border-radius:20px;
+    background:#461313;
+}
+
+.slide{
+    display:none;
+    width:100%;
+    height:100%;
+    position:absolute;
+}
+
+.slide.active{
+    display:block;
+}
+
+.slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.delete-btn{
+    position:absolute;
+    bottom:20px;
+    right:20px;
+    background:rgb(194, 84, 102);
+    color:rgb(247, 241, 241);
+}
+
+.controls{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.controls button{
+    background:#4f064a;
+    color:white;
+}
+
+.empty{
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#555;
+    font-size:22px;
+}
+
+.mensaje-exito{
+    background:#4CAF50;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:20px;
+    text-align:center;
+    font-weight:bold;
+}
